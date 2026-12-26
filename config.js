@@ -19,12 +19,12 @@
 window.BDAY_CONFIG = {
 
   /* ---------- 1. Who it's for --------------------------------------------- */
-  name: "Baabyy",        // her name, the way you'd write it in a sentence
-  nickname: "Baby",      // what you call her. "" = use her name instead
-  lights: "",            // what the sign spells at the big moment.
+  name: "Abhi💖",        // her name, the way you'd write it in a sentence
+  nickname: "love💕",      // what you call her. "" = use her name instead
+  lights: "HAPPY BIRTHDAY ABHI💖😘",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
                          // Examples: "BAABYY", "HBD BABY". Two words can wrap to two lines.
-  portrait: "assets/images/person.png",   // her picture for the "Starring" slide. "" = none
+  portrait: "assets/images/person.jpeg",   // her picture for the "Starring" slide. "" = none
 
   /* ---------- 2. Who it's from -------------------------------------------- */
   from: "",              // your name. "" = your name is never shown anywhere
@@ -51,9 +51,11 @@ window.BDAY_CONFIG = {
   // example line below, remove the // in front of it and change the file name.
   // To remove a photo, delete its line.
   photos: [
-    { src: "assets/images/photo1.jpg", caption: "" },
-    { src: "assets/images/photo2.jpg", caption: "" },
-    // { src: "assets/images/photo3.jpg", caption: "" },
+    { src: "assets/images/photo1.jpeg", caption: "Every picture holds a story, and you became the best part of mine ❤️" },
+    { src: "assets/images/photo2.jpeg", caption: "Every moment feels more beautiful when I’m with you 💕" },
+    { src: "assets/images/photo3.jpeg", caption: "Your smile is the loveliest light in my world 🌹" },
+    { src: "assets/images/photo4.jpeg", caption: "Even when we are apart, my heart always carries you close, my love 💖" },
+    { src: "assets/images/photo5.jpeg", caption: "You are in every memory and every dream I hope to live ✨" },
   ],
 
   /* ---------- 6. Music ----------------------------------------------------- */
@@ -135,7 +137,7 @@ and make it the best memory..
 
 lastly...
 I'd like to wish you one more time
-a very happy birthday babyy ❤️
+a very happy birthday ABHI❤️
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */

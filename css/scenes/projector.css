@@ -16,6 +16,22 @@
 }
 @media (min-width:760px){ .scene--projector{--proj-top:calc(var(--chrome-h) + var(--sp-8) + var(--sp-3))} }
 @media (orientation:landscape) and (max-height:500px){ .scene--projector{--proj-top:calc(var(--chrome-h) + var(--sp-8))} }
+@media (max-width:599px){
+  .scene--projector{--proj-top:calc(var(--chrome-h) + var(--sp-4))}
+  .proj-wall{left:var(--sp-3);right:var(--sp-3)}
+  .proj-frame--title{gap:var(--sp-2);padding:var(--sp-3)}
+  .proj-portrait{max-width:84%;max-height:52%}
+  .proj-name{font-size:var(--step-1)}
+  .proj-frame--bare .proj-name{font-size:var(--step-2)}
+  .scene-ui--projector .proj-caption{font-size:var(--step--1);line-height:1.35}
+  .scene-ui--projector .proj-row{gap:var(--sp-2)}
+}
+
+@media (max-width:599px) and (max-height:700px){
+  .scene--projector{--proj-top:calc(var(--chrome-h) + var(--sp-2))}
+  .proj-frame--title{gap:4px;padding:var(--sp-2)}
+  .proj-portrait{max-height:48%}
+}
 
 .proj-wall{position:absolute;top:calc(env(safe-area-inset-top) + var(--proj-top));bottom:var(--proj-dock, var(--dock-h));
   left:calc(var(--gutter) + env(safe-area-inset-left));right:var(--proj-side, calc(var(--gutter) + env(safe-area-inset-right)))}
